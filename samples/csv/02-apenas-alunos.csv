@@ -1,0 +1,6 @@
+_type,name,email,cpf,code,price,studentEmail,planCode,startDate,amount,paidAt
+student,Amanda Ribeiro,amanda@atlasfit.com,11100022233,,,,,,
+student,Vinícius Gomes,vinicius@atlasfit.com,44400055566,,,,,,
+student,Isabela Nunes,isabela@atlasfit.com,77700088899,,,,,,
+student,Gustavo Pereira,gustavo@atlasfit.com,,,,,,,
+student,Letícia Cardoso,leticia@atlasfit.com,99900011122,,,,,,

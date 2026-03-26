@@ -1,0 +1,17 @@
+{
+  "students": [
+    { "name": "Existente Silva", "email": "existente@atlasfit.com", "cpf": "11111111111" }
+  ],
+  "plans": [
+    { "code": "EXIST", "name": "Plano Existente", "price": 89.90 }
+  ],
+  "subscriptions": [
+    { "studentEmail": "existente@atlasfit.com", "planCode": "EXIST", "startDate": "2026-03-01" },
+    { "studentEmail": "fantasma@atlasfit.com", "planCode": "EXIST", "startDate": "2026-03-01" },
+    { "studentEmail": "existente@atlasfit.com", "planCode": "PLANO_FAKE", "startDate": "2026-03-01" }
+  ],
+  "payments": [
+    { "studentEmail": "existente@atlasfit.com", "planCode": "EXIST", "startDate": "2026-03-01", "amount": 89.90, "paidAt": "2026-03-05" },
+    { "studentEmail": "ninguem@atlasfit.com", "planCode": "NADA", "startDate": "2026-03-01", "amount": 50.00, "paidAt": "2026-03-05" }
+  ]
+}

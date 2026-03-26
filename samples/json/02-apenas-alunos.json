@@ -1,0 +1,9 @@
+{
+  "students": [
+    { "name": "Ana Beatriz", "email": "ana.b@atlasfit.com", "cpf": "12312312399" },
+    { "name": "Pedro Henrique", "email": "pedro.h@atlasfit.com" },
+    { "name": "Juliana Mendes", "email": "juliana@atlasfit.com", "cpf": "45645645600" },
+    { "name": "Thiago Costa", "email": "thiago@atlasfit.com", "cpf": "78978978711" },
+    { "name": "Fernanda Alves", "email": "fernanda@atlasfit.com" }
+  ]
+}

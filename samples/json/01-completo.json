@@ -1,0 +1,20 @@
+{
+  "students": [
+    { "name": "Lucas Oliveira", "email": "lucas@atlasfit.com", "cpf": "11122233344" },
+    { "name": "Camila Rocha", "email": "camila@atlasfit.com", "cpf": "55566677788" },
+    { "name": "Rafael Lima", "email": "rafael@atlasfit.com", "cpf": "99988877766" }
+  ],
+  "plans": [
+    { "code": "BASIC ", "name": "Plano Básico", "price": 79.90 },
+    { "code": "PREMIUM", "name": "Plano Premium", "price": 149.90 }
+  ],
+  "subscriptions": [
+    { "studentEmail": "lucas@atlasfit.com", "planCode": "BASIC", "startDate": "2026-01-01" },
+    { "studentEmail": "camila@atlasfit.com", "planCode": "PREMIUM", "startDate": "2026-01-15" },
+    { "studentEmail": "rafael@atlasfit.com", "planCode": "BASIC", "startDate": "2026-02-01" }
+  ],
+  "payments": [
+    { "studentEmail": "lucas@atlasfit.com", "planCode": "BASIC", "startDate": "2026-01-01", "amount": 79.90, "paidAt": "2026-01-05" },
+    { "studentEmail": "camila@atlasfit.com", "planCode": "PREMIUM", "startDate": "2026-01-15", "amount": 149.90, "paidAt": "2026-01-15" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "students": [
+    { "name": "João Silva", "email": "joao@email.com", "cpf": "12345678909" },
+    { "name": "Maria Santos", "email": "maria@email.com" },
+    { "name": "Pedro Oliveira", "email": "pedro@email.com", "cpf": "98765432100" }
+  ],
+  "plans": [
+    { "code": "MENSAL", "name": "Plano Mensal", "price": 99.90 },
+    { "code": "TRIMESTRAL", "name": "Plano Trimestral", "price": 249.90 },
+    { "code": "ANUAL", "name": "Plano Anual", "price": 899.90 }
+  ],
+  "subscriptions": [
+    { "studentEmail": "joao@email.com", "planCode": "MENSAL", "startDate": "2025-01-01" },
+    { "studentEmail": "maria@email.com", "planCode": "TRIMESTRAL", "startDate": "2025-01-15" },
+    { "studentEmail": "pedro@email.com", "planCode": "ANUAL", "startDate": "2025-02-01" }
+  ],
+  "payments": [
+    { "studentEmail": "joao@email.com", "planCode": "MENSAL", "startDate": "2025-01-01", "amount": 99.90, "paidAt": "2025-01-05" },
+    { "studentEmail": "maria@email.com", "planCode": "TRIMESTRAL", "startDate": "2025-01-15", "amount": 249.90, "paidAt": "2025-01-15" },
+    { "studentEmail": "pedro@email.com", "planCode": "ANUAL", "startDate": "2025-02-01", "amount": 449.95, "paidAt": "2025-02-01" },
+    { "studentEmail": "pedro@email.com", "planCode": "ANUAL", "startDate": "2025-02-01", "amount": 449.95, "paidAt": "2025-08-01" }
+  ]
+}

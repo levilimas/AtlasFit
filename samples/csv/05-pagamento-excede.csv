@@ -1,0 +1,6 @@
+_type,name,email,cpf,code,price,studentEmail,planCode,startDate,amount,paidAt
+student,Pagador Demais,pagador@atlasfit.com,66677788899,,,,,,
+plan,Plano Barato,,,BARATO,29.90,,,,
+subscription,,,,,,pagador@atlasfit.com,BARATO,2026-01-01,,
+payment,,,,,,pagador@atlasfit.com,BARATO,2026-01-01,29.90,2026-01-05
+payment,,,,,,pagador@atlasfit.com,BARATO,2026-01-01,15.00,2026-01-10

@@ -1,0 +1,11 @@
+_type,name,email,cpf,code,price,studentEmail,planCode,startDate,amount,paidAt
+student,Diego Ferreira,diego@atlasfit.com,44455566677,,,,,,
+student,Larissa Souza,larissa@atlasfit.com,88899900011,,,,,,
+student,Bruno Martins,bruno@atlasfit.com,22233344455,,,,,,
+plan,Plano Fit,,,FIT,119.90,,,,
+plan,Plano Black,,,BLACK,199.90,,,,
+subscription,,,,,,diego@atlasfit.com,FIT,2026-01-01,,
+subscription,,,,,,larissa@atlasfit.com,BLACK,2026-01-01,,
+subscription,,,,,,bruno@atlasfit.com,FIT,2026-02-01,,
+payment,,,,,,diego@atlasfit.com,FIT,2026-01-01,119.90,2026-01-05
+payment,,,,,,larissa@atlasfit.com,BLACK,2026-01-01,199.90,2026-01-10

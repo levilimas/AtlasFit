@@ -1,0 +1,8 @@
+_type,name,email,cpf,code,price,studentEmail,planCode,startDate,amount,paidAt
+student,Real Pessoa,real@atlasfit.com,55566677788,,,,,,
+plan,Plano Real,,,REAL,69.90,,,,
+subscription,,,,,,real@atlasfit.com,REAL,2026-03-01,,
+subscription,,,,,,ghost@atlasfit.com,REAL,2026-03-01,,
+subscription,,,,,,real@atlasfit.com,FAKE_PLAN,2026-03-01,,
+payment,,,,,,real@atlasfit.com,REAL,2026-03-01,69.90,2026-03-05
+payment,,,,,,ghost@atlasfit.com,GHOST_PLAN,2026-03-01,50.00,2026-03-05

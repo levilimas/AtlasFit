@@ -1,0 +1,9 @@
+{
+  "students": [
+    { "name": "Lucas Oliveira Atualizado", "email": "lucas@atlasfit.com", "cpf": "11122233344" },
+    { "name": "Novo Aluno Via Reimport", "email": "novo.reimport@atlasfit.com", "cpf": "00011122233" }
+  ],
+  "plans": [
+    { "code": "BASIC", "name": "Plano Básico Renovado", "price": 89.90 }
+  ]
+}

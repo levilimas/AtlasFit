@@ -1,0 +1,35 @@
+_type,name,email,cpf,code,price,studentEmail,planCode,startDate,amount,paidAt
+student,CSV Aluno 01,csv01@atlasfit.com,20000000001,,,,,,
+student,CSV Aluno 02,csv02@atlasfit.com,20000000002,,,,,,
+student,CSV Aluno 03,csv03@atlasfit.com,20000000003,,,,,,
+student,CSV Aluno 04,csv04@atlasfit.com,20000000004,,,,,,
+student,CSV Aluno 05,csv05@atlasfit.com,20000000005,,,,,,
+student,CSV Aluno 06,csv06@atlasfit.com,20000000006,,,,,,
+student,CSV Aluno 07,csv07@atlasfit.com,20000000007,,,,,,
+student,CSV Aluno 08,csv08@atlasfit.com,20000000008,,,,,,
+student,CSV Aluno 09,csv09@atlasfit.com,20000000009,,,,,,
+student,CSV Aluno 10,csv10@atlasfit.com,20000000010,,,,,,
+student,CSV Aluno 11,csv11@atlasfit.com,20000000011,,,,,,
+student,CSV Aluno 12,csv12@atlasfit.com,20000000012,,,,,,
+student,CSV Aluno 13,csv13@atlasfit.com,20000000013,,,,,,
+student,CSV Aluno 14,csv14@atlasfit.com,20000000014,,,,,,
+student,CSV Aluno 15,csv15@atlasfit.com,20000000015,,,,,,
+plan,Plano Start,,,START,39.90,,,,
+plan,Plano Pro,,,PRO,129.90,,,,
+plan,Plano Elite,,,ELITE,249.90,,,,
+subscription,,,,,,csv01@atlasfit.com,START,2026-01-01,,
+subscription,,,,,,csv02@atlasfit.com,PRO,2026-01-01,,
+subscription,,,,,,csv03@atlasfit.com,ELITE,2026-01-01,,
+subscription,,,,,,csv04@atlasfit.com,START,2026-01-01,,
+subscription,,,,,,csv05@atlasfit.com,PRO,2026-01-15,,
+subscription,,,,,,csv06@atlasfit.com,ELITE,2026-01-15,,
+subscription,,,,,,csv07@atlasfit.com,START,2026-02-01,,
+subscription,,,,,,csv08@atlasfit.com,PRO,2026-02-01,,
+subscription,,,,,,csv09@atlasfit.com,ELITE,2026-02-01,,
+subscription,,,,,,csv10@atlasfit.com,START,2026-02-01,,
+payment,,,,,,csv01@atlasfit.com,START,2026-01-01,39.90,2026-01-05
+payment,,,,,,csv02@atlasfit.com,PRO,2026-01-01,129.90,2026-01-05
+payment,,,,,,csv03@atlasfit.com,ELITE,2026-01-01,249.90,2026-01-05
+payment,,,,,,csv04@atlasfit.com,START,2026-01-01,20.00,2026-01-05
+payment,,,,,,csv04@atlasfit.com,START,2026-01-01,19.90,2026-01-15
+payment,,,,,,csv05@atlasfit.com,PRO,2026-01-15,129.90,2026-01-20

@@ -1,0 +1,55 @@
+{
+  "students": [
+    { "name": "Aluno 001", "email": "aluno001@atlasfit.com", "cpf": "10000000001" },
+    { "name": "Aluno 002", "email": "aluno002@atlasfit.com", "cpf": "10000000002" },
+    { "name": "Aluno 003", "email": "aluno003@atlasfit.com", "cpf": "10000000003" },
+    { "name": "Aluno 004", "email": "aluno004@atlasfit.com", "cpf": "10000000004" },
+    { "name": "Aluno 005", "email": "aluno005@atlasfit.com", "cpf": "10000000005" },
+    { "name": "Aluno 006", "email": "aluno006@atlasfit.com", "cpf": "10000000006" },
+    { "name": "Aluno 007", "email": "aluno007@atlasfit.com", "cpf": "10000000007" },
+    { "name": "Aluno 008", "email": "aluno008@atlasfit.com", "cpf": "10000000008" },
+    { "name": "Aluno 009", "email": "aluno009@atlasfit.com", "cpf": "10000000009" },
+    { "name": "Aluno 010", "email": "aluno010@atlasfit.com", "cpf": "10000000010" },
+    { "name": "Aluno 011", "email": "aluno011@atlasfit.com", "cpf": "10000000011" },
+    { "name": "Aluno 012", "email": "aluno012@atlasfit.com", "cpf": "10000000012" },
+    { "name": "Aluno 013", "email": "aluno013@atlasfit.com", "cpf": "10000000013" },
+    { "name": "Aluno 014", "email": "aluno014@atlasfit.com", "cpf": "10000000014" },
+    { "name": "Aluno 015", "email": "aluno015@atlasfit.com", "cpf": "10000000015" },
+    { "name": "Aluno 016", "email": "aluno016@atlasfit.com", "cpf": "10000000016" },
+    { "name": "Aluno 017", "email": "aluno017@atlasfit.com", "cpf": "10000000017" },
+    { "name": "Aluno 018", "email": "aluno018@atlasfit.com", "cpf": "10000000018" },
+    { "name": "Aluno 019", "email": "aluno019@atlasfit.com", "cpf": "10000000019" },
+    { "name": "Aluno 020", "email": "aluno020@atlasfit.com", "cpf": "10000000020" }
+  ],
+  "plans": [
+    { "code": "BRONZE", "name": "Plano Bronze", "price": 59.90 },
+    { "code": "SILVER", "name": "Plano Silver", "price": 99.90 },
+    { "code": "GOLD", "name": "Plano Gold", "price": 159.90 }
+  ],
+  "subscriptions": [
+    { "studentEmail": "aluno001@atlasfit.com", "planCode": "BRONZE", "startDate": "2026-01-01" },
+    { "studentEmail": "aluno002@atlasfit.com", "planCode": "SILVER", "startDate": "2026-01-01" },
+    { "studentEmail": "aluno003@atlasfit.com", "planCode": "GOLD", "startDate": "2026-01-01" },
+    { "studentEmail": "aluno004@atlasfit.com", "planCode": "BRONZE", "startDate": "2026-01-01" },
+    { "studentEmail": "aluno005@atlasfit.com", "planCode": "SILVER", "startDate": "2026-01-01" },
+    { "studentEmail": "aluno006@atlasfit.com", "planCode": "GOLD", "startDate": "2026-01-01" },
+    { "studentEmail": "aluno007@atlasfit.com", "planCode": "BRONZE", "startDate": "2026-01-15" },
+    { "studentEmail": "aluno008@atlasfit.com", "planCode": "SILVER", "startDate": "2026-01-15" },
+    { "studentEmail": "aluno009@atlasfit.com", "planCode": "GOLD", "startDate": "2026-01-15" },
+    { "studentEmail": "aluno010@atlasfit.com", "planCode": "BRONZE", "startDate": "2026-02-01" },
+    { "studentEmail": "aluno011@atlasfit.com", "planCode": "SILVER", "startDate": "2026-02-01" },
+    { "studentEmail": "aluno012@atlasfit.com", "planCode": "GOLD", "startDate": "2026-02-01" },
+    { "studentEmail": "aluno013@atlasfit.com", "planCode": "BRONZE", "startDate": "2026-02-01" },
+    { "studentEmail": "aluno014@atlasfit.com", "planCode": "SILVER", "startDate": "2026-02-01" },
+    { "studentEmail": "aluno015@atlasfit.com", "planCode": "GOLD", "startDate": "2026-02-01" }
+  ],
+  "payments": [
+    { "studentEmail": "aluno001@atlasfit.com", "planCode": "BRONZE", "startDate": "2026-01-01", "amount": 59.90, "paidAt": "2026-01-05" },
+    { "studentEmail": "aluno002@atlasfit.com", "planCode": "SILVER", "startDate": "2026-01-01", "amount": 99.90, "paidAt": "2026-01-05" },
+    { "studentEmail": "aluno003@atlasfit.com", "planCode": "GOLD", "startDate": "2026-01-01", "amount": 159.90, "paidAt": "2026-01-05" },
+    { "studentEmail": "aluno004@atlasfit.com", "planCode": "BRONZE", "startDate": "2026-01-01", "amount": 59.90, "paidAt": "2026-01-10" },
+    { "studentEmail": "aluno005@atlasfit.com", "planCode": "SILVER", "startDate": "2026-01-01", "amount": 99.90, "paidAt": "2026-01-10" },
+    { "studentEmail": "aluno010@atlasfit.com", "planCode": "BRONZE", "startDate": "2026-02-01", "amount": 30.00, "paidAt": "2026-02-05" },
+    { "studentEmail": "aluno010@atlasfit.com", "planCode": "BRONZE", "startDate": "2026-02-01", "amount": 29.90, "paidAt": "2026-02-15" }
+  ]
+}

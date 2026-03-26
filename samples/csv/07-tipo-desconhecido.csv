@@ -1,0 +1,6 @@
+_type,name,email,cpf,code,price,studentEmail,planCode,startDate,amount,paidAt
+student,Normal User,normal@atlasfit.com,33344455566,,,,,,
+plan,Plano Normal,,,NORMAL,79.90,,,,
+unknown,Dado Estranho,estranho@email.com,,,,,,,
+teacher,Professor X,profx@email.com,,,,,,,
+subscription,,,,,,normal@atlasfit.com,NORMAL,2026-03-01,,

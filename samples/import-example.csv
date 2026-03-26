@@ -1,0 +1,9 @@
+_type,name,email,cpf,code,price,studentEmail,planCode,startDate,amount,paidAt
+student,João Silva,joao@email.com,12345678909,,,,,,
+student,Maria Santos,maria@email.com,,,,,,,,
+plan,Plano Mensal,,,MENSAL,99.90,,,,
+plan,Plano Trimestral,,,TRIMESTRAL,249.90,,,,
+subscription,,,,,,joao@email.com,MENSAL,2025-01-01,,
+subscription,,,,,,maria@email.com,TRIMESTRAL,2025-01-15,,
+payment,,,,,,joao@email.com,MENSAL,2025-01-01,99.90,2025-01-05
+payment,,,,,,maria@email.com,TRIMESTRAL,2025-01-15,249.90,2025-01-15

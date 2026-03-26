@@ -1,0 +1,15 @@
+{
+  "students": [
+    { "name": "Devedor Total", "email": "devedor@atlasfit.com", "cpf": "33344455566" }
+  ],
+  "plans": [
+    { "code": "MINI", "name": "Plano Mini", "price": 39.90 }
+  ],
+  "subscriptions": [
+    { "studentEmail": "devedor@atlasfit.com", "planCode": "MINI", "startDate": "2026-02-01" }
+  ],
+  "payments": [
+    { "studentEmail": "devedor@atlasfit.com", "planCode": "MINI", "startDate": "2026-02-01", "amount": 39.90, "paidAt": "2026-02-05" },
+    { "studentEmail": "devedor@atlasfit.com", "planCode": "MINI", "startDate": "2026-02-01", "amount": 10.00, "paidAt": "2026-02-10" }
+  ]
+}

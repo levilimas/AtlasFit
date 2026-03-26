@@ -1,0 +1,16 @@
+{
+  "students": [
+    { "name": "Parcelado Silva", "email": "parcelado@atlasfit.com", "cpf": "22233344455" }
+  ],
+  "plans": [
+    { "code": "ANUAL", "name": "Plano Anual", "price": 999.00 }
+  ],
+  "subscriptions": [
+    { "studentEmail": "parcelado@atlasfit.com", "planCode": "ANUAL", "startDate": "2026-01-01" }
+  ],
+  "payments": [
+    { "studentEmail": "parcelado@atlasfit.com", "planCode": "ANUAL", "startDate": "2026-01-01", "amount": 333.00, "paidAt": "2026-01-05" },
+    { "studentEmail": "parcelado@atlasfit.com", "planCode": "ANUAL", "startDate": "2026-01-01", "amount": 333.00, "paidAt": "2026-02-05" },
+    { "studentEmail": "parcelado@atlasfit.com", "planCode": "ANUAL", "startDate": "2026-01-01", "amount": 333.00, "paidAt": "2026-03-05" }
+  ]
+}

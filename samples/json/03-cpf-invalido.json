@@ -1,0 +1,11 @@
+{
+  "students": [
+    { "name": "Carlos Inválido", "email": "carlos.inv@atlasfit.com", "cpf": "123" },
+    { "name": "Patrícia Inválida", "email": "patricia.inv@atlasfit.com", "cpf": "abc12345678" },
+    { "name": "Roberto Válido", "email": "roberto@atlasfit.com", "cpf": "98765432100" },
+    { "name": "Sem CPF", "email": "semcpf@atlasfit.com" }
+  ],
+  "plans": [
+    { "code": "LIGHT", "name": "Plano Light", "price": 49.90 }
+  ]
+}

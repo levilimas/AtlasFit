@@ -1,0 +1,6 @@
+_type,name,email,cpf,code,price,studentEmail,planCode,startDate,amount,paidAt
+student,CPF Curto,cpfcurto@atlasfit.com,12345,,,,,,
+student,CPF Longo,cpflongo@atlasfit.com,1234567890123,,,,,,
+student,CPF Letras,cpfletras@atlasfit.com,abcdefghijk,,,,,,
+student,CPF Valido,cpfvalido@atlasfit.com,11122233344,,,,,,
+student,Sem CPF OK,semcpf2@atlasfit.com,,,,,,,

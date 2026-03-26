@@ -1,0 +1,78 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Student {
+  id        String   @id @default(uuid())
+  name      String
+  email     String   @unique
+  cpf       String?
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  subscriptions Subscription[]
+
+  @@map("students")
+}
+
+model Plan {
+  id        String   @id @default(uuid())
+  code      String   @unique
+  name      String
+  price     Decimal  @db.Decimal(10, 2)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  subscriptions Subscription[]
+
+  @@map("plans")
+}
+
+model Subscription {
+  id        String   @id @default(uuid())
+  studentId String   @map("student_id")
+  planId    String   @map("plan_id")
+  startDate DateTime @map("start_date")
+  status    String   @default("active")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  student  Student   @relation(fields: [studentId], references: [id])
+  plan     Plan      @relation(fields: [planId], references: [id])
+  payments Payment[]
+
+  @@unique([studentId, planId, startDate])
+  @@map("subscriptions")
+}
+
+model Payment {
+  id             String   @id @default(uuid())
+  subscriptionId String   @map("subscription_id")
+  amount         Decimal  @db.Decimal(10, 2)
+  paidAt         DateTime @map("paid_at")
+  createdAt      DateTime @default(now()) @map("created_at")
+
+  subscription Subscription @relation(fields: [subscriptionId], references: [id])
+
+  @@map("payments")
+}
+
+model Import {
+  id              String   @id @default(uuid())
+  filename        String
+  fileHash        String   @unique @map("file_hash")
+  status          String   @default("pending")
+  totalRecords    Int      @default(0) @map("total_records")
+  processedRecords Int     @default(0) @map("processed_records")
+  errorCount      Int      @default(0) @map("error_count")
+  errorDetails    String?  @map("error_details")
+  createdAt       DateTime @default(now()) @map("created_at")
+  updatedAt       DateTime @updatedAt @map("updated_at")
+
+  @@map("imports")
+}
